@@ -32,7 +32,7 @@ export const PORTFOLIO_DATA = {
      */
     resumeUrl: '/resume.pdf',
     email: 'richardparker1328@gmail.com',
-    linkedin: 'https://linkedin.com/in/richard-parker',
+    linkedin: 'https://www.linkedin.com/in/richard-parker-62191b385',
     github: 'https://github.com/RICHARD1328',
   },
 

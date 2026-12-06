@@ -199,7 +199,9 @@ export default function Contact() {
                   <LinkedInIcon className="h-4 w-4 text-cyan-400" aria-hidden="true" />
                   LinkedIn
                 </span>
-                <span className="font-mono text-xs text-slate-500">/in/richard-parker</span>
+                <span className="font-mono text-xs text-slate-500">
+                  {personal.linkedin.replace(/^https?:\/\/(www\.)?linkedin\.com/, '')}
+                </span>
               </a>
 
               <a
